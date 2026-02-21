@@ -31,6 +31,7 @@ for a curated list of packages and resources.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
+* [Claude Code Open](https://github.com/kill136/claude-code-open) - Open-source AI coding platform with CLI and Web IDE, featuring 37+ tools, multi-agent orchestration, and MCP protocol support.
 
 **Electron apps**
 
