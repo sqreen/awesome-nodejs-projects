@@ -85,7 +85,8 @@ for a curated list of packages and resources.
 ## Chat Bots
 
 * [PokéDex Go Messenger Bot](https://github.com/zwacky/pokedex-go) ([website](https://www.facebook.com/PokedexGo/)) - A Pokédex Messenger Bot for Pokémon Go to easily find Pokémon and their strenghts & weaknesses.
-* [System Discord Bot](https://github.com/shiigehiro/System) ([website](https://shiigehiro.github.io/system)) - A Moderative and user-friendly Discord bot. 
+* [System Discord Bot](https://github.com/shiigehiro/System) ([website](https://shiigehiro.github.io/system)) - A Moderative and user-friendly Discord bot.
+* [OpenClaw Easy](https://github.com/openclaw/openclaw) ([website](https://openclaw-easy.com)) - Connect AI models (ChatGPT, Claude, Ollama) to WhatsApp, Telegram, Slack, and Discord. MIT-licensed Node.js/TypeScript engine with a free desktop app.
  
 ## Analytics
 
