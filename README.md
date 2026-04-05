@@ -55,6 +55,7 @@ for a curated list of packages and resources.
 
 * [Cloud Commander](https://github.com/coderaiser/cloudcmd)([website](https://cloudcmd.io)) - Orthodox web file manager with console and editor.
 * [MyDrive](https://github.com/subnub/myDrive) - Self Hostable Fully Featured Google Drive Clone, using MongoDB, Typescript, Amazon S3/Filesystem, and Express. 
+* [FileShot](https://github.com/FileShot/FileShotZKE) ([website](https://fileshot.io)) - Zero-knowledge encrypted file sharing. AES-256-GCM browser-side encryption; the decryption key never leaves the URL fragment.
 
 ## Lifestyle
 
