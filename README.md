@@ -68,6 +68,8 @@ for a curated list of packages and resources.
 * [Gadael](https://github.com/gadael/gadael) ([website](http://www.gadael.org)) Leave management software with french work regulations support.
 * [Basic Hospital Information Management Application](https://github.com/IMA-WorldHealth/bhima-2.X) ([website](https://bhi.ma/)) - Hospital management suite for the developing world.
 * [Agile GPS](https://github.com/llambda/agilegps) - Real-time fleet tracking software
+* [Overloop CLI](https://github.com/sortlist/overloop-cli) ([website](https://agent.overloop.ai)) - AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native.
+* [Signals CLI](https://github.com/sortlist/signals-cli) - Intent signal monitoring. Track LinkedIn engagers, keyword posters, job changers, and funding events. JSON output for agent pipelines.
 
 ## Science
 
