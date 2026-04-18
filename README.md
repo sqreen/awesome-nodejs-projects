@@ -31,6 +31,7 @@ for a curated list of packages and resources.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
+* [Webhook Debugger, Logger & API Mocking Suite](https://github.com/ar27111994/webhook-debugger-logger) ([website](https://apify.com/ar27111994/webhook-debugger-logger)) - Self-hosted webhook debugging and API mocking app with live inspection, replay, forwarding, and signature verification.
 
 **Electron apps**
 
