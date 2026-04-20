@@ -31,6 +31,8 @@ for a curated list of packages and resources.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
+* [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - AI-powered background code analysis agent for Claude Code that continuously monitors your codebase and provides intelligent suggestions.
+* [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - Universal skill and slash-command manager for AI coding assistants, enabling easy creation and sharing of reusable skills.
 
 **Electron apps**
 
