@@ -91,6 +91,10 @@ for a curated list of packages and resources.
 
 * [Countly](https://github.com/countly/countly-server) ([website](http://count.ly)) - Open source, mobile & web analytics and marketing platform for Android, iOS and web.
 
+## Education
+
+* [Equip](https://github.com/ArVaViT/equip) ([website](https://equipbible.com)) - Free, open-source learning management system for Bible schools and nonprofits. Built with React, TypeScript, Vite, and Tailwind CSS on the frontend; FastAPI on the backend.
+
 ## License
 
 ![CC0 badge](https://upload.wikimedia.org/wikipedia/commons/f/f9/CC-Zero-badge.svg)
