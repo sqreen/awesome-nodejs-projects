@@ -93,7 +93,7 @@ for a curated list of packages and resources.
 
 ## Education
 
-* [Bible School LMS](https://github.com/ArVaViT/biblie-school) ([website](https://biblie-school-frontend.vercel.app)) - Free, open-source learning management system for Bible schools and nonprofits. Built with React, TypeScript, Vite, and Tailwind CSS on the frontend; FastAPI on the backend.
+* [Equip](https://github.com/ArVaViT/equip) ([website](https://equipbible.com)) - Free, open-source learning management system for Bible schools and nonprofits. Built with React, TypeScript, Vite, and Tailwind CSS on the frontend; FastAPI on the backend.
 
 ## License
 
