@@ -29,6 +29,7 @@ for a curated list of packages and resources.
 * [Eve](https://github.com/witheve/Eve) ([website](http://witheve.com/)) - Eve is a set of tools to help us think. Currently, these tools include: a temporal query language, a compiler, and a database.
 * [Hotel](https://github.com/typicode/hotel) - Start your dev servers from your browser and get local domains in seconds.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
+* [SaaS Starter Lite](https://github.com/sayahweb2-png/saas-starter-lite) ([website](https://demo.cloudrix.io)) - Production-ready NestJS + Angular SaaS boilerplate with JWT/OAuth/2FA auth, Stripe payments, multi-tenancy, RBAC, Docker, and Terraform.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
 
