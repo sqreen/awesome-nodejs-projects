@@ -85,6 +85,7 @@ for a curated list of packages and resources.
 ## Chat Bots
 
 * [PokéDex Go Messenger Bot](https://github.com/zwacky/pokedex-go) ([website](https://www.facebook.com/PokedexGo/)) - A Pokédex Messenger Bot for Pokémon Go to easily find Pokémon and their strenghts & weaknesses.
+* [qq-ai-bot](https://github.com/happysnaker/qq-ai-bot) ([website](https://happysnaker.github.io/qq-ai-bot/)) - Self-hosted QQ ↔ AI bot scaffold for OneBot 11 / NapCat / LLOneBot with persistent sessions, progress streaming, and a Docker demo.
 * [System Discord Bot](https://github.com/shiigehiro/System) ([website](https://shiigehiro.github.io/system)) - A Moderative and user-friendly Discord bot. 
  
 ## Analytics
