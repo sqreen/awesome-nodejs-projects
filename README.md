@@ -90,6 +90,7 @@ for a curated list of packages and resources.
 ## Analytics
 
 * [Countly](https://github.com/countly/countly-server) ([website](http://count.ly)) - Open source, mobile & web analytics and marketing platform for Android, iOS and web.
+* [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) ([website](https://meka.im/google-trends-for-agent)) - Free MIT-licensed Google Trends CLI & MCP server that calibrates 0–100 relative curves into real daily search volume using 59 public Google Ads anchors.
 
 ## License
 
