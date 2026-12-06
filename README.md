@@ -31,6 +31,7 @@ for a curated list of packages and resources.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
+* [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Open-source Node.js and TypeScript MCP server for monitoring live operational status and incidents across OpenAI, Anthropic, and Vercel with zero API keys.
 
 **Electron apps**
 
