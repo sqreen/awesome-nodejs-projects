@@ -31,6 +31,7 @@ for a curated list of packages and resources.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
 * [Node-RED](https://github.com/node-red/node-red) - A visual tool for wiring the Internet of Things
 * [nscm](https://github.com/nodesource/nscm) - An open-source CLI tool for working with NodeSource Certified Modules
+* [Gitropolis](https://github.com/Feynman-13/gitropolis) ([website](https://feynman-13.github.io/gitropolis/)) - Turn any Git repository into a self-contained, offline isometric city you can explore, with commit traffic, a time machine and contributor landmarks.
 
 **Electron apps**
 
