@@ -26,6 +26,7 @@ for a curated list of packages and resources.
 * [David-www](https://github.com/alanshaw/david-www) ([website](https://david-dm.org/)) - David helps keep your project dependencies up to date.
 * [JSON-server](https://github.com/typicode/json-server) - Get a full fake REST API with zero coding in less than 30 seconds (seriously).
 * [Mongo-Express](https://github.com/mongo-express/mongo-express) - Web-based MongoDB admin interface, written with express.
+* [waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac) ([website](https://www.gurdharam.com/blog/whatsapp-cloud-api-hmac-webhook)) - Zero-dependency Node.js Meta WhatsApp Cloud API raw-body HMAC-SHA256 webhook verifier.
 * [Eve](https://github.com/witheve/Eve) ([website](http://witheve.com/)) - Eve is a set of tools to help us think. Currently, these tools include: a temporal query language, a compiler, and a database.
 * [Hotel](https://github.com/typicode/hotel) - Start your dev servers from your browser and get local domains in seconds.
 * [Hackathon Starter](https://github.com/sahat/hackathon-starter) - A boilerplate for Node.js web applications.
