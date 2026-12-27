@@ -21,3 +21,8 @@ Thank you for your suggestion!
 ### Updating your PR
 
 A lot of times, making a PR adhere to the standards above can be difficult. If the maintainers notice anything that we'd like changed, we'll ask you to edit your PR before we merge it. If you're not sure how to do that, [here is a guide](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md) on the different ways you can update your PR so that we can merge it.
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - Blood-language to npm toolkit: packages Blood code as WebAssembly with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation.
